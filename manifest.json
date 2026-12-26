@@ -4,10 +4,12 @@
 	"name": "Slim Streak Suits",
 	"description": "Alter the Streak suits to use the Hitman 2 slim fit signature suit models.",
 	"authors": ["Jojje"],
-	"version": "1.3.0",
-	"frameworkVersion": "3.0.0-rc.6",
+	"version": "2.0.0",
+	"frameworkVersion": "3.0.5",
 	"url": "https://github.com/JojjeE/h3-slim-streak-suits",
-	"conditions": { "supportedGames": ["h3"] },
+	"conditions": {
+		"supportedGames": ["h3"]
+	},
 	"data": {
 		"contentFolders": ["base"],
 		"deployAfter": ["Atampy26.InvertedStreakSuits@^1.0.0"]
@@ -27,7 +29,9 @@
 			"name": "Black Streak",
 			"description": "Slim down the Black Streak.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["suits/black_streak"] }
+			"data": {
+				"contentFolders": ["suits/black_streak"]
+			}
 		},
 		{
 			"id": "blue",
@@ -35,7 +39,9 @@
 			"name": "Blue Streak",
 			"description": "Slim down the Blue Streak.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["suits/blue_streak"] }
+			"data": {
+				"contentFolders": ["suits/blue_streak"]
+			}
 		},
 		{
 			"id": "green",
@@ -43,7 +49,9 @@
 			"name": "Green Streak",
 			"description": "Slim down the Green Streak.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["suits/green_streak"] }
+			"data": {
+				"contentFolders": ["suits/green_streak"]
+			}
 		},
 		{
 			"id": "whitesunset",
@@ -51,7 +59,9 @@
 			"name": "White Sunset",
 			"description": "Slim down the White Sunset.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["suits/red_streak"] }
+			"data": {
+				"contentFolders": ["suits/red_streak"]
+			}
 		},
 		{
 			"id": "purple",
@@ -59,7 +69,9 @@
 			"name": "Purple Streak",
 			"description": "Slim down the Purple Streak.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["suits/purple_streak"] }
+			"data": {
+				"contentFolders": ["suits/purple_streak"]
+			}
 		},
 		{
 			"id": "blackturtle",
@@ -67,7 +79,9 @@
 			"name": "Black Turtle Streak",
 			"description": "Slim down the Black Turtle Streak.",
 			"defaultValue": true,
-			"data": { "contentFolders": ["suits/blackturtle"] }
+			"data": {
+				"contentFolders": ["suits/blackturtle"]
+			}
 		},
 		{
 			"id": "variant",
