@@ -130,7 +130,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@1.3.0\", \"black\") == Some(true)"
+					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@2.0.1\", \"black\") == Some(true)"
 				},
 				{
 					"id": "variant-blue",
@@ -174,7 +174,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@1.3.0\", \"blue\") == Some(true)"
+					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@2.0.1\", \"blue\") == Some(true)"
 				},
 				{
 					"id": "variant-green",
@@ -218,7 +218,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@1.3.0\", \"green\") == Some(true)"
+					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@2.0.1\", \"green\") == Some(true)"
 				},
 				{
 					"id": "variant-whitesunset",
@@ -262,7 +262,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@1.3.0\", \"whitesunset\") == Some(true)"
+					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@2.0.1\", \"whitesunset\") == Some(true)"
 				},
 				{
 					"id": "variant-purple",
@@ -306,7 +306,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@1.3.0\", \"purple\") == Some(true)"
+					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@2.0.1\", \"purple\") == Some(true)"
 				},
 				{
 					"id": "variant-blackturtle",
@@ -350,7 +350,7 @@
 							]
 						}
 					],
-					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@1.3.0\", \"blackturtle\") == Some(true)"
+					"displayCondition": "mod_option(\"Jojje.SlimStreakSuits@2.0.1\", \"blackturtle\") == Some(true)"
 				}
 			]
 		}
